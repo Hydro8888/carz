@@ -6,12 +6,12 @@ Linux x86-64 Ubuntu에서 Python 3와 Docker Compose v2를 갖춘 뒤 실행합�
 
 ```bash
 cd /home/ubuntu &&
-curl -fL --retry 3 -o install-carz-v0.2.1.sh https://github.com/Hydro8888/carz/releases/download/v0.2.1/install-carz.sh &&
-printf '%s  %s\n' '5023555ae8861d0539d2c7f7db3b28061723615b34aff182d6e633f0da616c7a' install-carz-v0.2.1.sh | sha256sum -c - &&
-bash ./install-carz-v0.2.1.sh
+curl -fL --retry 3 -o install-carz-server.sh https://github.com/Hydro8888/carz/releases/download/v0.2.1/install-carz-server.sh &&
+printf '%s  %s\n' '9186b76a6729e18a27b702dbe5f77357751d084220300d3e3916b781794a6abd' install-carz-server.sh | sha256sum -c - &&
+bash ./install-carz-server.sh
 ```
 
-설치 경로는 `/home/ubuntu/carz`입니다. v0.2.0에서 업데이트할 때 기존 `.env`와 DB 볼륨을 사용합니다. 이전 버전은 순서대로 업데이트하세요. 직접 수정한 설치 파일이 있으면 해당 경로를 표시하고 멈춥니다.
+설치 경로는 `/home/ubuntu/carz`입니다. 신규 설치와 공식 v0.1.0, v0.1.1, v0.2.0에서 v0.2.1로의 직접 업데이트를 지원합니다. 기존 `.env`와 DB 볼륨을 사용합니다. 공식 릴리스와 다른 설치 파일이 있으면 경로와 SHA-256을 표시하고 멈춥니다.
 
 ## 차량 사진·영상 등록
 
